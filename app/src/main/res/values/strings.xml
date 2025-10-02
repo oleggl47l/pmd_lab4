@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">pmd_lab4</string>
+    <string name="activate_func">Активировать функции</string>
+    <string name="t_on">ВКЛ</string>
+    <string name="t_off">ВЫКЛ</string>
+    <string name="choose_color">Выберите цвет:</string>
+    <string name="red">Красный</string>
+    <string name="green">Зеленый</string>
+    <string name="blue">Синий</string>
+    <string name="status_inactive">Статус: элементы не активны</string>
+    <string name="reset">Сбросить</string>
+    <string name="imgbtn">imgbtn</string>
+</resources>
